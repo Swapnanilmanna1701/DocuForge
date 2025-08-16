@@ -103,12 +103,12 @@ export function AuthModal({ isOpen, onClose, mode, onModeChange }: AuthModalProp
 
   return (
     <Dialog open={isOpen} onOpenChange={onClose}>
-      <DialogContent className="glass border-border/20 max-w-md">
+      <DialogContent className="glass border-border/20 max-w-md" aria-describedby="auth-description">
         <DialogHeader>
           <DialogTitle className="text-center text-2xl font-bold">
             {mode === "login" ? "Welcome Back" : "Get Started"}
           </DialogTitle>
-          <p className="text-center text-muted-foreground">
+          <p id="auth-description" className="text-center text-muted-foreground">
             {mode === "login" 
               ? "Sign in to your ASPIR account" 
               : "Create your ASPIR account"
